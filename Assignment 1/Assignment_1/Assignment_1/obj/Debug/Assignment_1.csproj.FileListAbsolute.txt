@@ -1,0 +1,12 @@
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.csproj.AssemblyReference.cache
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.form_main.resources
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.formmenulist.resources
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.Properties.Resources.resources
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.csproj.GenerateResource.cache
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\bin\Debug\Assignment_1.exe.config
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\bin\Debug\Assignment_1.exe
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\bin\Debug\Assignment_1.pdb
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.exe
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.pdb
+C:\Users\ACER\Downloads\Assignment 1\Assignment_1\Assignment_1\obj\Debug\Assignment_1.FormCheckout.resources
